@@ -1,7 +1,7 @@
 # Handoff rule
 
 ## When to hand off
-- Threshold: <N> compactions **or** <H> hours of conversation, whichever comes first. (Ours: 3 compactions or 48 hours, tightened from 5 / 72.)
+- Threshold: [N] compactions **or** [H] hours of conversation, whichever comes first. (Ours: 3 compactions or 48 hours, tightened from 5 / 72.)
 - Store these numbers in one config. The compaction hook, the periodic watcher and any reports must read the same values.
 
 ## Who gets the instruction
@@ -11,8 +11,8 @@
 - Two live sessions in one folder: handle the one further over the threshold first, one at a time. Do not skip the folder.
 
 ## Limits
-- Per folder: <n> handoffs per day. (Ours: 2.)
-- Across all folders: <m> per day as a runaway stop. (Ours: 20.) A single global cap blocked sessions that needed a handoff.
+- Per folder: [n] handoffs per day. (Ours: 2.)
+- Across all folders: [m] per day as a runaway stop. (Ours: 20.) A single global cap blocked sessions that needed a handoff.
 
 ## Closing the old session
 1. The old session writes the handoff note. A script checks the required fields.

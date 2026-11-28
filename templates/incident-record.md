@@ -1,4 +1,4 @@
-# Incident — <short name> (<YYYY-MM-DD>)
+# Incident — [short name] ([YYYY-MM-DD])
 
 ## What happened
 - One or two sentences. Times, which sessions or jobs, what was lost.

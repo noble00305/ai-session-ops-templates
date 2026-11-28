@@ -1,4 +1,4 @@
-# Handoff — <old session name> → next session (<YYYY-MM-DD HH:MM>)
+# Handoff — [old session name] → next session ([YYYY-MM-DD HH:MM])
 
 <!-- All five headings are required. Write "None" if a field is empty. A script should reject the note if any heading has no text under it. -->
 
